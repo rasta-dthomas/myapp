@@ -1,3 +1,23 @@
+.banner {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	text-align: center;
+	background-image: url('../images/james-mcdonald-3d4sSUChunA-unsplash.jpg');
+	background-size: cover;
+	background-position: center;
+	background-repeat: none;
+	min-height: 300px;
+	width:98%;
+	color: #fff;
+	padding: 1rem;
+	position: relative;
+}
+
+.banner-logo {
+	font-size: 3rem;
+}
+
 .navbar {
 	display: flex;
 	gap: 12px;
