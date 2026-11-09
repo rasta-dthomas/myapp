@@ -1,8 +1,8 @@
 <?php
 $host = 'localhost';
-$db = 'myapp_db';
-$user = 'myapp_user';
-$pass = 'p@55w0rd!';
+$db = 'rpgitsolns_user';
+$user = 'rpgitcontactform_user';
+$pass = 'p@55w0rd!!';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
@@ -15,6 +15,8 @@ $options = [
 try {
 	$pdo = new PDO($dsn, $user, $pass, $options);
 } catch (\PDOException $e) {
-	throw new \PDOException($e->getMessage(), (int)$e->getCode());
+	// Log the actual error privately and show a generic message to the user;
+	error_log($e->getMessage());
+	exit('Database connection failed.');
 }
 ?>
