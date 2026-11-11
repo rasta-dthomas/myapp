@@ -10,7 +10,8 @@
 	<header class="banner">
 		<div class="banner-logo">My Site</div>
 		<nav class="navbar">
-			<a href="form/form.php" class="nav-btn">Form</a>
+			<a href="index.html" class="active">Home</a>
+			<a href="submit.php" class="nav-btn">Contact Us</a>
 			<a href="phpinfo.php" class="nav-btn">PHP Info</a>
 		</nav>
 	</header>
