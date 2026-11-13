@@ -5,6 +5,7 @@
 	<meta name="viewport" content="width=device=width, initial-scale=1.0">
 	<title>My LAMP Web App</title>
 	<link rel="stylesheet" href="css/banner.css">
+	<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 	<!-- Banner with Collapsible-style Navigation Menu -->
