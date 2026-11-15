@@ -1,6 +1,6 @@
 <?php
 //submit.php
-require_onec 'config.php';
+require_once 'config.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 	// 1. Collect and trim inputs
@@ -63,6 +63,3 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 ?>
-
-
-
