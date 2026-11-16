@@ -1,5 +1,5 @@
 <?php
-define('DB_HOST', 'MashonasLaptop');
+define('DB_HOST', '127.0.0.1');
 define('DB_NAME', 'rpgitsolns_user');
 define('DB_USER', 'rpgitcontactform_user');
 define('DB_PASS', 'p@55w0rd!!');
