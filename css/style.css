@@ -1,6 +1,40 @@
-body { background-color: blue; font-family: Arial, sans-serif; margin: 40px; background-color: lightblue; }
-.container { background: #fff; padding: 20px; border-radius: 5px; max-width: 500px; }
-ul { list-style: none; padding: 0; }
-li { padding: 10px; background: #eee; margin-bottom: 5px; border-radius: 3px; }
-input[type="text"] { width: 70%; padding: 8px; }
-input[type="submit"] { padding: 8px 15px; }
+body {
+	font-family: Arial, sans-serif;
+	background-color: lightblue;
+	color: #333;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+/*
+ul {
+	list-style: none;
+	padding: 0;
+}
+
+li {
+	padding: 10px;
+	background: #eee;
+	margin-bottom: 5px;
+	border-radius: 3px;
+}
+
+input[type="text"] {
+	width: 70%;
+	padding: 8px;
+}
+
+input[type="submit"] {
+	padding: 8px 15px;
+}
+
+main {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 40px 20px;
+}
+*/

@@ -1,11 +1,12 @@
 <?php
-$host = 'localhost';
-$db = 'rpgitsolns_user';
-$user = 'rpgitcontactform_user';
-$pass = 'p@55w0rd!!';
-$charset = 'utf8mb4';
+define('DB_HOST', 'MashonasLaptop');
+define('DB_NAME', 'rpgitsolns_user');
+define('DB_USER', 'rpgitcontactform_user');
+define('DB_PASS', 'p@55w0rd!!');
+define('DB_CHARSET', 'utf8mb4');
 
-$dsn = "mysql:host=$host;dbname=$db;charset=$charset";
+$dsn = "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=" . DB_CHARSET;
+
 $options = [
 	PDO::ATTR_ERRMODE		=> PDO::ERRMODE_EXCEPTION,
 	PDO::ATTR_DEFAULT_FETCH_MODE	=> PDO::FETCH_ASSOC,
@@ -16,7 +17,7 @@ try {
 	$pdo = new PDO($dsn, $user, $pass, $options);
 } catch (\PDOException $e) {
 	// Log the actual error privately and show a generic message to the user;
-	error_log($e->getMessage());
-	exit('Database connection failed.');
+	error_log("Database Connection Error: " . $e->getMessage());
+	die("Database connection failed. Please try again later.");
 }
 ?>
