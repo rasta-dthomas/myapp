@@ -18,7 +18,7 @@ unset($_SESSION['flash_message'], $_SESSION['flash_type'], $_SESSION['old_input'
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="css/bannr.css">
-	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/register.css">
 	<title>Submit Info | User Portal</title>
 </head>
 <body>
@@ -104,3 +104,6 @@ unset($_SESSION['flash_message'], $_SESSION['flash_type'], $_SESSION['old_input'
 
 </body>
 </html>
+
+
+/* 	<link rel="stylesheet" href="css/style.css"> */
