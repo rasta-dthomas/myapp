@@ -53,7 +53,7 @@ if (empty($errors)) {
 		$stmt->execute([
 			':first_name' => $first_name,
 			':last_name'  => $last_name,
-			':telephone'  => $telepnone,
+			':telephone'  => $telephone,
 			':email'      => $email,
 			':comment'    => $comment,
 		]);
