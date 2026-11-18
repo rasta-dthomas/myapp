@@ -1,11 +1,11 @@
 <?php
-define('DB_HOST', '127.0.0.1');
-define('DB_NAME', 'rpgitsolns_user');
-define('DB_USER', 'rpgit_form_user');
-define('DB_PASS', 'p@55w0rd!!');
-define('DB_CHARSET', 'utf8mb4');
+$host = 'localhost';
+$db = 'rpgitsolns_db';
+$user = 'rpgit_form_user';
+$pass = 'p@55w0rd!!';
+$charset = 'utf8mb4';
 
-$dsn = "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=" . DB_CHARSET;
+$dsn = "mysql:host=$host;dbname=$db;charset=$charset";
 
 $options = [
 	PDO::ATTR_ERRMODE		=> PDO::ERRMODE_EXCEPTION,
