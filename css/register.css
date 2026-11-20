@@ -36,6 +36,12 @@ main {
 	max-width: 500px;
 }
 
+div label div.required {
+	color: #726E6D;
+	font-weight: 300;
+	font-size: 0.95rem;
+}
+
 h2 {
 	margin-top: 0;
 	margin-bottom: 20px;
@@ -128,4 +134,8 @@ button:hover {
 button:disabled {
 	background-color: #99c2ff;
 	cursor: not-allowed;
+}
+
+.g-recaptcha {
+	margin: 15px 0;
 }

@@ -19,6 +19,7 @@ unset($_SESSION['flash_message'], $_SESSION['flash_type'], $_SESSION['old_input'
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<link rel="stylesheet" href="css/bannr.css">
 	<link rel="stylesheet" href="css/register.css">
+	<script src="https://google.com/recaptcha/api.js" async defer></script>
 	<title>Submit Info | User Portal</title>
 </head>
 <body>
@@ -46,22 +47,22 @@ unset($_SESSION['flash_message'], $_SESSION['flash_type'], $_SESSION['old_input'
 			<input type="hidden" name="csrf_token" value="<?= htmlspecialchars($_SESSION['csrf_token']) ?>">
 
 			<div class="form-group">
-				<label for="first_name">First Name</label>
+				<label for="first_name">First Name<div class="required"> (required)</div></label>
 				<input type="text" id="first_name" name="first_name" maxlength="50" value="<?= htmlspecialchars($old_input['first_name'] ?? '') ?>" required>
 			</div>
 
 			<div class="form-group">
-				<label for="last_name">Last Name</label>
+				<label for="last_name">Last Name<div class="required"> (required)</div></label>
 				<input type="text" id="last_name" name="last_name" maxlength="50" value="<?= htmlspecialchars($old_input['last_name'] ?? '') ?>" required>
 			</div>
 
 			<div class="form-group">
-				<label for="telephone">Telephone Number</label>
+				<label for="telephone">Telephone Number<div class="required"> (required)</div></label>
 				<input type="tel" id="telephone" name="telephone" placeholder="+1 (555) 123-4567" pattern="^\+?[0-9\s\-\(\)]{7,20}$" maxlength="20" value="<?= htmlspecialchars($old_input['telephone'] ?? '') ?>" required>
 			</div>
 
 			<div class="form-group">
-				<label for="email">Email Address</label>
+				<label for="email">Email Address<div class="required"> (required)</div></label>
 				<input type="email" id="email" name="email" maxlength="100" value="<?= htmlspecialchars($old_input['email'] ?? '') ?>" required>
 			</div>
 
@@ -70,6 +71,8 @@ unset($_SESSION['flash_message'], $_SESSION['flash_type'], $_SESSION['old_input'
 				<textarea id="comment" name="comment" required><?= htmlspecialchars($old_input['comment'] ?? '') ?></textarea>
 				<div class="word-counter" id="wordCounter">0 / 500 words</div>
 			</div>
+
+			<div class="g-recaptcha" data-sitekey="6Ld_XCkuAAAAAlVJOz4Tt-GFUcWgRvTa-Z9bbhSk"></div>
 
 			<button type="submit" id="submitBtn">Submit</button>
 		</form>
