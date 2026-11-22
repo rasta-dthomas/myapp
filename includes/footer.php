@@ -6,7 +6,7 @@
                 <div class="footer-section">
                         <h3>Contact Us</h3>
                         <address class="contact-info">
-                                <p><i class="fas fa-map-marker-alt"></i>2081 Mountain Vist Way<br> &nbsp;&nbsp;Reno, NV 89519</p>
+                                <p><i class="fas fa-map-marker-alt"></i> 2081 Mountain Vist Way<br>Reno, NV 89519</p>
                                 <p><i class="fas fa-phone"></i> <a href="tel:+15046214342">(504) 621-4342</a></p>
                                 <p><i class="fas fa-envelope"></i> <a href="mailto:davin.thomas@rpgitsolutions.com">davin.thomas@rpgitsolutions.com</a></p>
                         </address>
