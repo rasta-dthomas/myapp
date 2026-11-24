@@ -24,7 +24,6 @@
 			<a href="phpinfo.php" class="nav-btn">PHP Info</a>
 		</nav>
 	</header>
-	<hr/>
 	<main>
 		<div class="hero-card">
 			<h1>Welcome to Our Community</h1>

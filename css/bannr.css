@@ -1,17 +1,25 @@
-.banner {
+.banner { 
+	flex: 1;
 	display: flex;
-	justify-content: space-between;
+	/*flex-wrap: wrap;*/
+	box-sizing: border-box;
+	max-width: 1100px;
+	justify-content: center;
+	/*justify-content: space-between;*/ 
 	align-items: center;
 	text-align: center;
 	background-image: url('../images/james-mcdonald-3d4sSUChunA-unsplash.jpg');
-	background-size: cover;
+	background-size: 100%; 
 	background-position: center;
-	background-repeat: none;
-	min-height: 300px;
-	width:98%;
+	background-repeat: no repeat;
+	min-height: 300px; 
+	width:100%;
 	color: #fff;
-	padding: 1rem;
+	margin: 0;
+	padding: 0;
 	position: relative;
+	/*padding: 1rem;*/
+	/*position: relative;*/
 }
 
 .banner-logo {
@@ -20,7 +28,7 @@
 
 .navbar {
 	display: flex;
-	gap: 12px;
+	gap: 30px;
 	align-items: center;
 }
 
