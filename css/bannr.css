@@ -16,10 +16,8 @@
 	width:100%;
 	color: #fff;
 	margin: 0;
-	padding: 0;
+	padding: 1rem;
 	position: relative;
-	/*padding: 1rem;*/
-	/*position: relative;*/
 }
 
 .banner-logo {
