@@ -32,7 +32,8 @@ if (empty($first_name) || empty($last_name) || empty($telephone) || empty($email
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 	$errors[] = "A valid email address is required.";
 }
-if (!preg_match('/^\+?[0-9\s\-\(\)]{7,20}$/', $telephone)) {
+// if (!preg_match('/^\+?[0-9\s\-\(\)]{7,20}$/', $telephone)) {
+if (!preg_match('/^(?:\(\d{3}\)|\d{3})-?\d{3}-?\d{4}$/', $telephone)) {
 	$errors[] = "Please enter a valid telephone number.";
 }
 
