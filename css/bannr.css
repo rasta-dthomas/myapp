@@ -1,9 +1,9 @@
 .banner { 
 	flex: 1;
 	display: flex;
-	/*flex-wrap: wrap;*/
+	flex-wrap: wrap;
 	box-sizing: border-box;
-	max-width: 1100px;
+	max-width: 1200px;
 	justify-content: center;
 	/*justify-content: space-between;*/ 
 	align-items: center;
