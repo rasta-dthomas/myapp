@@ -1,21 +1,15 @@
 .banner { 
-	flex: 1;
 	display: flex;
-	flex-wrap: wrap;
-	box-sizing: border-box;
-	max-width: 1200px;
-	justify-content: center;
-	/*justify-content: space-between;*/ 
+	justify-content: space-between;
 	align-items: center;
 	text-align: center;
 	background-image: url('../images/james-mcdonald-3d4sSUChunA-unsplash.jpg');
-	background-size: 100%; 
+	background-size: cover; 
 	background-position: center;
 	background-repeat: no repeat;
 	min-height: 300px; 
 	width:100%;
 	color: #fff;
-	margin: 0;
 	padding: 1rem;
 	position: relative;
 }
