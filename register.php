@@ -25,16 +25,7 @@ unset($_SESSION['flash_message'], $_SESSION['flash_type'], $_SESSION['old_input'
 	<title>Submit Info | User Portal</title>
 </head>
 <body>
-	<!-- Navigation Menu -->
-	<header class="banner">
-		<div class="banner-logo">RPG IT Solutions</div>
-		<nav class="navbar">
-			<a href="index.php" class="active nav-btn">Home</a>
-			<a href="submit.php" class="nav-btn">Contact Us</a>
-			<a href="phpinfo.php" class="nav-btn">PHP Info</a>
-		</nav>
-	</header>
-
+	<?php include 'includes/bannr.php'; ?>
 	<main>
 		<div class="form-container">
 			<h2>Submit Your Information</h2>
