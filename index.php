@@ -1,43 +1,31 @@
+<?php
+// index.php Main Landing Page
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device=width, initial-scale=1.0">
-	<title>My LAMP Web App</title>
-	<link rel="stylesheet" href="css/banner.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>RPG IT Solutions, LLC</title>
+	<link rel="stylesheet" href="css/bannr.css">
 	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/index.css">
+	<link rel="stylesheet" href="https://cloudflare.com">
+	<link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
-	<!-- Banner with Collapsible-style Navigation Menu -->
-	<header class="banner">
-		<div class="banner-logo">RPG IT Solutions, LLC.</div>
 
-		<details class="banner-menu">
-			<summary class="menu-toggle">Menu</summary>
-			<nav class="menu-links">
-				<a href="form/form.php?page=form">Form</a>
-				<a href="phpinfo.php?page=phpinfo">PHP Info</a>
-			</nav>
-		</details>
-	</header>
-	<hr>
-
-	<!-- Dynamic Content Area -->
+	<?php include 'includes/bannr.php'; ?>
 	<main>
-		<?php
-			$page = isset($_GET['page']) ? $_GET['page'] : 'form';
-
-			switch ($page) {
-				case 'phpinfo':
-					if (file_exists('phpinfo.php')) {
-						include 'phpinfo.php';
-					} else {
-						echo '<p>PHP Info page not found.</p>';
-					}
-					break;
-			}
-		?>
-
+		<div class="hero-card">
+			<h1>Welcome to Our Community</h1>
+			<p>
+				We would love to hear from you. Register your contanct details and share your feedback with our team in just a few monents.
+			</p>
+			<a href="submit.php" class="cta-button">Get Started &rarr;</a>
+		</div>
 	</main>
+
+	<?php include 'includes/footer.php'; ?>
 </body>
 </html>

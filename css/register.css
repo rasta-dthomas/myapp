@@ -1,0 +1,132 @@
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoi UI", Roboto, Helvetica, Arial, sans-serif;
+	background-color: #f4f7f6;
+	color: #333;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding: 30px 20px;
+}
+
+.form-container {
+	background: #ffffff;
+	padding: 30px;
+	border-radius: 8px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	width: 100%;
+	max-width: 500px;
+}
+
+div label div.required {
+	color: #726E6D;
+	font-weight: 300;
+	font-size: 0.95rem;
+}
+
+h2 {
+	margin-top: 0;
+	margin-bottom: 20px;
+	font-size: 1.5rem;
+	color: #222;
+}
+
+.alert {
+	padding: 12px 15px;
+	border-radius: 5px;
+	margin-bottom: 20px;
+	font-size: 0.95rem;
+}
+
+.alert-success {
+	background-color: #d4edda;
+	color: #155724;
+	border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+	background-color: #f8d7da;
+	color: #721c24;
+	border: 1px solid #f5c6cb;
+}
+
+.form-group {
+	margin-bottom: 16px;
+}
+
+label {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+	font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+textarea {
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	font-size: 1rem;
+	box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+	border-color: #0066cc;
+	outline: none;
+}
+
+textarea {
+	resize: vertical;
+	min-height: 130px;
+}
+
+.word-counter {
+	font-size: 0.85rem;
+	color: #666;
+	text-align: right;
+	margin-top: 4px;
+}
+
+.word-counter.limit-exceeded {
+	color: #d93025;
+	font-weight: bold;
+}
+
+button {
+	width: 50%;
+	padding: 12px;
+	background-color: #0066cc;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background-color 0.2s;
+}
+
+button:hover {
+	background-color: #0052a3;
+}
+
+button:disabled {
+	background-color: #99c2ff;
+	cursor: not-allowed;
+}
+
+.g-recaptcha {
+	margin: 15px 0;
+}
